@@ -1,0 +1,20 @@
+Certificate gallery entries:
+- NPTEL: Introduction to Internet of Things (Jan–Apr 2026 · Elite · 79%)
+- Infosys Springboard: Front End Web Developer Certification (17 January 2026)
+- Infosys Springboard: JavaScript (7 January 2026)
+- Infosys Springboard: HTML5 – The Language (7 January 2026)
+- Infosys Springboard: CSS3 (7 January 2026)
+- MongoDB: MongoDB Basics for Students (16 July 2026)
+- MongoDB: Building AI Agents with MongoDB (16 July 2026)
+- MongoDB: Building RAG Apps Using MongoDB (16 July 2026)
+- MongoDB: Vector Search Fundamentals (16 July 2026)
+- MongoDB: AI Data Strategy with MongoDB (16 July 2026)
+- SkillRack: Data Structure – C Course (Hands-On) (8 February 2026)
+- SkillRack: C Programming Course (Hands-On) (19 February 2026)
+- TATA · Forage: GenAI Powered Data Analytics Job Simulation (24 December 2026 · EDA, risk profiling, delinquency prediction and collections strategy)
+- Maincrafts Technology: Full Stack Web Developer Internship (7 June – 22 July 2026)
+- Bharat Sanchar Nigam Limited: Telecom & Data Network (18–22 May 2026 · Rajiv Gandhi Memorial Telecom Training Centre, Chennai)
+- Thelema Infotech Solution: Data and Artificial Intelligence Internship (8–26 May 2026)
+- Vaigai Valley: Embedded Systems & PCB Designing Internship (25 November – 12 December 2026 · 15-day hands-on internship)
+
+Note: the Infosys Front End Web Developer certificate was uploaded twice and is listed once.
